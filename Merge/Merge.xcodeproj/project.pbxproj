@@ -1,0 +1,542 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		19452B8AE7723CF4DAEA3A9A /* Pods_Merge.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8D291A4A92AD1F33790910C3 /* Pods_Merge.framework */; };
+		28BBC32B2EB48B7F001321A8 /* JellyBaden.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 28BBC32A2EB48B7F001321A8 /* JellyBaden.xcframework */; };
+		FE41F5542EAFB35A00B01800 /* Merge.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = FE41F54E2EAFB35A00B01800 /* Merge.xcdatamodeld */; };
+		FE41F5572EAFB35A00B01800 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FE41F5482EAFB35A00B01800 /* Assets.xcassets */; };
+		FE41F5592EAFB35A00B01800 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FE41F54B2EAFB35A00B01800 /* LaunchScreen.storyboard */; };
+		FE41F55A2EAFB35A00B01800 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FE41F54D2EAFB35A00B01800 /* Main.storyboard */; };
+		FE41F56B2EAFBC7600B01800 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE41F5682EAFBC7600B01800 /* SceneDelegate.swift */; };
+		FE41F56C2EAFBC7600B01800 /* ZephyriumHomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE41F5692EAFBC7600B01800 /* ZephyriumHomeViewController.swift */; };
+		FE41F56E2EAFBC7600B01800 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE41F5632EAFBC7600B01800 /* AppDelegate.swift */; };
+		FE41F56F2EAFBC7600B01800 /* AuricHowToViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE41F5642EAFBC7600B01800 /* AuricHowToViewController.swift */; };
+		FE41F5702EAFBC7600B01800 /* ChimaeraGameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE41F5652EAFBC7600B01800 /* ChimaeraGameViewController.swift */; };
+		FE41F5722EAFBC7600B01800 /* ZephyriumHomeViewController+Layout.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE41F56A2EAFBC7600B01800 /* ZephyriumHomeViewController+Layout.swift */; };
+		FE41F5732EAFBC7600B01800 /* MergeImages.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE41F5662EAFBC7600B01800 /* MergeImages.swift */; };
+		FE41F57B2EAFD1D300B01800 /* AesirUIFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE41F5782EAFD1D300B01800 /* AesirUIFactory.swift */; };
+		FE41F57C2EAFD1D300B01800 /* MnemosyneScoreStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE41F5792EAFD1D300B01800 /* MnemosyneScoreStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		28BBC32A2EB48B7F001321A8 /* JellyBaden.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = JellyBaden.xcframework; sourceTree = "<group>"; };
+		293C0856BC3F01548065E652 /* Pods-Merge.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Merge.debug.xcconfig"; path = "Target Support Files/Pods-Merge/Pods-Merge.debug.xcconfig"; sourceTree = "<group>"; };
+		8D010F5C8F13CB3D79A3FFDA /* Pods-Merge.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Merge.release.xcconfig"; path = "Target Support Files/Pods-Merge/Pods-Merge.release.xcconfig"; sourceTree = "<group>"; };
+		8D291A4A92AD1F33790910C3 /* Pods_Merge.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Merge.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE41F52C2EAFB23B00B01800 /* Merge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Merge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE41F5482EAFB35A00B01800 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FE41F5492EAFB35A00B01800 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FE41F54A2EAFB35A00B01800 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FE41F54C2EAFB35A00B01800 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		FE41F5522EAFB35A00B01800 /* Merge.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Merge.xcdatamodel; sourceTree = "<group>"; };
+		FE41F5632EAFBC7600B01800 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FE41F5642EAFBC7600B01800 /* AuricHowToViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuricHowToViewController.swift; sourceTree = "<group>"; };
+		FE41F5652EAFBC7600B01800 /* ChimaeraGameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChimaeraGameViewController.swift; sourceTree = "<group>"; };
+		FE41F5662EAFBC7600B01800 /* MergeImages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MergeImages.swift; sourceTree = "<group>"; };
+		FE41F5682EAFBC7600B01800 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		FE41F5692EAFBC7600B01800 /* ZephyriumHomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZephyriumHomeViewController.swift; sourceTree = "<group>"; };
+		FE41F56A2EAFBC7600B01800 /* ZephyriumHomeViewController+Layout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ZephyriumHomeViewController+Layout.swift"; sourceTree = "<group>"; };
+		FE41F5782EAFD1D300B01800 /* AesirUIFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AesirUIFactory.swift; sourceTree = "<group>"; };
+		FE41F5792EAFD1D300B01800 /* MnemosyneScoreStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MnemosyneScoreStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FE41F5292EAFB23B00B01800 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19452B8AE7723CF4DAEA3A9A /* Pods_Merge.framework in Frameworks */,
+				28BBC32B2EB48B7F001321A8 /* JellyBaden.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		07674EDB77E1F52540E0A0F0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8D291A4A92AD1F33790910C3 /* Pods_Merge.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B209487E595BB6A8E5BC059D /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				293C0856BC3F01548065E652 /* Pods-Merge.debug.xcconfig */,
+				8D010F5C8F13CB3D79A3FFDA /* Pods-Merge.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		FE41F5232EAFB23B00B01800 = {
+			isa = PBXGroup;
+			children = (
+				FE41F5512EAFB35A00B01800 /* Merge */,
+				FE41F52D2EAFB23B00B01800 /* Products */,
+				B209487E595BB6A8E5BC059D /* Pods */,
+				07674EDB77E1F52540E0A0F0 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		FE41F52D2EAFB23B00B01800 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE41F52C2EAFB23B00B01800 /* Merge.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FE41F5512EAFB35A00B01800 /* Merge */ = {
+			isa = PBXGroup;
+			children = (
+				FE41F5632EAFBC7600B01800 /* AppDelegate.swift */,
+				FE41F5682EAFBC7600B01800 /* SceneDelegate.swift */,
+				FE41F5742EAFD1B500B01800 /* Home */,
+				FE41F5762EAFD1C300B01800 /* Images */,
+				FE41F57A2EAFD1D300B01800 /* Aesir */,
+				FE41F5752EAFD1BF00B01800 /* Main */,
+				FE41F56A2EAFBC7600B01800 /* ZephyriumHomeViewController+Layout.swift */,
+				28BBC32A2EB48B7F001321A8 /* JellyBaden.xcframework */,
+				FE41F5482EAFB35A00B01800 /* Assets.xcassets */,
+				FE41F5492EAFB35A00B01800 /* Info.plist */,
+				FE41F54B2EAFB35A00B01800 /* LaunchScreen.storyboard */,
+				FE41F54D2EAFB35A00B01800 /* Main.storyboard */,
+				FE41F54E2EAFB35A00B01800 /* Merge.xcdatamodeld */,
+			);
+			path = Merge;
+			sourceTree = "<group>";
+		};
+		FE41F5742EAFD1B500B01800 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				FE41F5642EAFBC7600B01800 /* AuricHowToViewController.swift */,
+				FE41F5652EAFBC7600B01800 /* ChimaeraGameViewController.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		FE41F5752EAFD1BF00B01800 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				FE41F5692EAFBC7600B01800 /* ZephyriumHomeViewController.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		FE41F5762EAFD1C300B01800 /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				FE41F5662EAFBC7600B01800 /* MergeImages.swift */,
+			);
+			path = Images;
+			sourceTree = "<group>";
+		};
+		FE41F57A2EAFD1D300B01800 /* Aesir */ = {
+			isa = PBXGroup;
+			children = (
+				FE41F5782EAFD1D300B01800 /* AesirUIFactory.swift */,
+				FE41F5792EAFD1D300B01800 /* MnemosyneScoreStore.swift */,
+			);
+			path = Aesir;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FE41F52B2EAFB23B00B01800 /* Merge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE41F5422EAFB23D00B01800 /* Build configuration list for PBXNativeTarget "Merge" */;
+			buildPhases = (
+				963F07CCDFE94F8E0799697C /* [CP] Check Pods Manifest.lock */,
+				FE41F5282EAFB23B00B01800 /* Sources */,
+				FE41F5292EAFB23B00B01800 /* Frameworks */,
+				FE41F52A2EAFB23B00B01800 /* Resources */,
+				0FAE1059F8DF00C519371234 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Merge;
+			productName = Merge;
+			productReference = FE41F52C2EAFB23B00B01800 /* Merge.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FE41F5242EAFB23B00B01800 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					FE41F52B2EAFB23B00B01800 = {
+						CreatedOnToolsVersion = 16.3;
+						LastSwiftMigration = 1630;
+					};
+				};
+			};
+			buildConfigurationList = FE41F5272EAFB23B00B01800 /* Build configuration list for PBXProject "Merge" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FE41F5232EAFB23B00B01800;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE41F52D2EAFB23B00B01800 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FE41F52B2EAFB23B00B01800 /* Merge */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FE41F52A2EAFB23B00B01800 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE41F5572EAFB35A00B01800 /* Assets.xcassets in Resources */,
+				FE41F5592EAFB35A00B01800 /* LaunchScreen.storyboard in Resources */,
+				FE41F55A2EAFB35A00B01800 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0FAE1059F8DF00C519371234 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Merge/Pods-Merge-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Merge/Pods-Merge-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Merge/Pods-Merge-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		963F07CCDFE94F8E0799697C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Merge-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FE41F5282EAFB23B00B01800 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE41F5542EAFB35A00B01800 /* Merge.xcdatamodeld in Sources */,
+				FE41F56B2EAFBC7600B01800 /* SceneDelegate.swift in Sources */,
+				FE41F56C2EAFBC7600B01800 /* ZephyriumHomeViewController.swift in Sources */,
+				FE41F56E2EAFBC7600B01800 /* AppDelegate.swift in Sources */,
+				FE41F56F2EAFBC7600B01800 /* AuricHowToViewController.swift in Sources */,
+				FE41F5702EAFBC7600B01800 /* ChimaeraGameViewController.swift in Sources */,
+				FE41F57B2EAFD1D300B01800 /* AesirUIFactory.swift in Sources */,
+				FE41F57C2EAFD1D300B01800 /* MnemosyneScoreStore.swift in Sources */,
+				FE41F5722EAFBC7600B01800 /* ZephyriumHomeViewController+Layout.swift in Sources */,
+				FE41F5732EAFBC7600B01800 /* MergeImages.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		FE41F54B2EAFB35A00B01800 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FE41F54A2EAFB35A00B01800 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		FE41F54D2EAFB35A00B01800 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FE41F54C2EAFB35A00B01800 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FE41F5432EAFB23D00B01800 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 293C0856BC3F01548065E652 /* Pods-Merge.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Merge/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Split and Merge";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Merge.splits;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FE41F5442EAFB23D00B01800 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8D010F5C8F13CB3D79A3FFDA /* Pods-Merge.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Merge/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Split and Merge";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Merge.splits;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FE41F5452EAFB23D00B01800 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FE41F5462EAFB23D00B01800 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FE41F5272EAFB23B00B01800 /* Build configuration list for PBXProject "Merge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE41F5452EAFB23D00B01800 /* Debug */,
+				FE41F5462EAFB23D00B01800 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE41F5422EAFB23D00B01800 /* Build configuration list for PBXNativeTarget "Merge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE41F5432EAFB23D00B01800 /* Debug */,
+				FE41F5442EAFB23D00B01800 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		FE41F54E2EAFB35A00B01800 /* Merge.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				FE41F5522EAFB35A00B01800 /* Merge.xcdatamodel */,
+			);
+			currentVersion = FE41F5522EAFB35A00B01800 /* Merge.xcdatamodel */;
+			path = Merge.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = FE41F5242EAFB23B00B01800 /* Project object */;
+}
